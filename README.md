@@ -121,12 +121,3 @@
 
 ---
 
-## Demo Hesaplar
-
-| Rol / Sürücü | E-posta | Şifre |
-|---|---|---|
-| **Admin** (Sistem Yöneticisi) | `admin@site.com` | `Admin123!` |
-| **Ahmet Yılmaz** (İstanbul — Yamaha YZF-R25) | `ahmet@site.com` | `User123!` |
-| **Elif Kaya** (Ankara — Bajaj Pulsar NS200) | `elif@site.com` | `User123!` |
-| **Mert Demir** (İzmir — Yamaha MT-07) | `mert@site.com` | `User123!` |
-| **Can Özkan** (Antalya — Kawasaki Z650) | `can@site.com` | `User123!` |
