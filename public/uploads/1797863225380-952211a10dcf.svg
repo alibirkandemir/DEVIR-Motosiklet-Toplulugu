@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#spot)"/>
+  <ellipse cx="600" cy="565" rx="430" ry="38" fill="#000000" opacity="0.55"/>
+  <line x1="80" y1="570" x2="1120" y2="570" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+
+  <!-- Sleek Car Silhouette -->
+  <g transform="">
+    <path d="M180 495 L205 420 Q220 395 290 385 L430 375 L545 295 Q610 270 760 278 L885 355 Q995 372 1020 422 L1035 495 Q1030 515 990 518 L225 518 Q185 516 180 495 Z" fill="url(#bodyGrad)" stroke="#ffffff" stroke-opacity="0.22" stroke-width="3"/>
+    <!-- Windows -->
+    <path d="M465 372 L560 310 Q610 290 735 296 L845 362 L465 372 Z" fill="url(#glass)" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="655" y1="295" x2="645" y2="368" stroke="#0f172a" stroke-width="6"/>
+    <!-- Accent Body Line -->
+    <path d="M235 438 Q600 412 975 432" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
+    <!-- Headlight & Taillight -->
+    <path d="M950 402 L1012 414 L995 436 L945 424 Z" fill="#f8fafc"/>
+    <path d="M192 418 L242 406 L248 430 L195 438 Z" fill="#ef4444"/>
+    <!-- Front & Rear Wheels -->
+    <g>
+      <circle cx="335" cy="512" r="72" fill="#090b10" stroke="#334155" stroke-width="6"/>
+      <circle cx="335" cy="512" r="46" fill="#1e293b" stroke="#cbd5e1" stroke-width="4"/>
+      <circle cx="335" cy="512" r="14" fill="#f97316"/>
+      <circle cx="870" cy="512" r="72" fill="#090b10" stroke="#334155" stroke-width="6"/>
+      <circle cx="870" cy="512" r="46" fill="#1e293b" stroke="#cbd5e1" stroke-width="4"/>
+      <circle cx="870" cy="512" r="14" fill="#f97316"/>
+    </g>
+  </g>
+
+  <!-- Studio Overlay Badges -->
+  <text x="64" y="96" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#f97316" letter-spacing="4">DEVİR GARAGE</text>
+  <text x="64" y="156" font-family="Inter, Segoe UI, sans-serif" font-size="52" font-weight="800" fill="#ffffff">Honda Civic 1.5 VTEC</text>
+  <text x="64" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="500" fill="#94a3b8">2021 • Studio Profile</text>
+</svg>
